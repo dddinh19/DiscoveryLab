@@ -12,4 +12,4 @@ For returning users, ranker minus decay was +0.0225 (paired bootstrap 95% interv
 
 See the frozen protocol for the deterministic 2,500-user sample, shared sample-derived catalog, and zero director feature during refitting and scoring. There were 387,139 pre-cutoff ratings and 7,201 ratings in the holdout among those sampled users. These are fresh dates, not known disjoint people and not a full MovieLens 32M run. Official CSV bytes matched the GroupLens checksums.
 
-Reproduce from the parent folder with `.venv-ml/bin/python -m DiscoveryLab.fresh_holdout --output DiscoveryLab/outputs/fresh-32m-2023-reproduction`. Exact counts, training cutoffs and paired intervals are in `outputs/fresh-32m-2023/summary.json`; per-user NDCG is in `outputs/fresh-32m-2023/per_user.csv.gz`.
+Follow the [holdout instructions](../README.md#reproduce-the-2023-holdout) to generate counts, cutoffs and intervals in `summary.json` and per-user NDCG in `per_user.csv.gz`.

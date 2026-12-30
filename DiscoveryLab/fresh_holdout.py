@@ -1,4 +1,4 @@
-"""Run from New direction: .venv-ml/bin/python -m DiscoveryLab.fresh_holdout."""
+"""Run from the repository root with .venv-ml/bin/python -m DiscoveryLab.fresh_holdout."""
 import argparse
 from datetime import datetime, timezone
 import hashlib
